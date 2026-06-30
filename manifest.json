@@ -1,0 +1,11 @@
+{
+  "id": "dashboard",
+  "name": "Dashboard",
+  "version": "1.0.0",
+  "author": "pikzelperfekt",
+  "authorUrl": "https://github.com/pikzelperfekt",
+  "description": "Adds a custom Dashboard tab — a web panel that lists your instances with one-click launch. Demonstrates plugin-rendered UI.",
+  "repo": "pikzelperfekt/lodestone-dashboard",
+  "main": "main.js",
+  "permissions": ["instances", "launch", "ui"]
+}
